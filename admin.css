@@ -1,0 +1,128 @@
+/* ------------ GLOBAL ------------ */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef1f5;
+    padding: 20px;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+/* ------------ CARD BOXES ------------ */
+.card {S
+    background: white;
+    padding: 25px;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 650px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    border-left: 6px solid #4F7BFF;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #4F7BFF;
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    gap: 8px;
+}
+
+/* ------------ INPUTS ------------ */
+input {
+    width: 30%;
+    padding: 10px;
+    margin: 7px 1%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #4F7BFF;
+    box-shadow: 0 0 6px rgba(79, 123, 255, 0.3);
+    outline: none;
+}
+
+/* ------------ BUTTONS ------------ */
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Primary button */
+button[type="submit"] {
+    background: #4F7BFF;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background: #3b63d4;
+}
+
+/* Delete button */
+.deleteBtn {
+    background: #ff3636 !important;
+    color: white;
+}
+
+.deleteBtn:hover {
+    background: #d42c2c !important;
+}
+
+/* ------------ PRODUCT LIST ------------ */
+#productList {
+    list-style: none;
+    padding: 0;
+}
+
+#productList li {
+    background: #fff;
+    padding: 15px 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border-left: 5px solid #4F7BFF;
+    /* display: flex;
+    justify-content: space-between; */
+    align-items: center;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.08);
+    animation: fadeIn 0.3s ease;
+}
+
+#productList li span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+}
+
+/* ID label color */
+#productList li strong {
+    color: #4F7BFF;
+}
+
+
+/* ------------ ANIMATIONS ------------ */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
